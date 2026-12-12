@@ -162,7 +162,7 @@ GEM
       net-smtp
     marcel (1.2.1)
     matrix (0.4.3)
-    mini_magick (5.4.0)
+    mini_magick (5.4.1)
       logger
     mini_mime (1.1.5)
     minitest (6.0.6)
@@ -388,7 +388,7 @@ DEPENDENCIES
   importmap-rails
   jbuilder
   kamal
-  mini_magick (~> 5.0)
+  mini_magick (~> 5.4)
   pg
   propshaft
   puma (>= 5.0)
